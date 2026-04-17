@@ -44,7 +44,7 @@ st.markdown(
             color: var(--text);
         }
         .block-container {
-            padding-top: 1.2rem;
+            padding-top: 4.2rem;
             padding-bottom: 1rem;
             max-width: 1200px;
         }
@@ -249,7 +249,7 @@ def classify_signal(wait_now: float | None, is_fresh: bool):
     if (wait_now is None) or (not is_fresh):
         return "SEM DADOS", "#6b6b80"
     if wait_now <= 3:
-        return "FLUIDO", "#47ffb0"
+        return "RÁPIDO", "#47ffb0"
     if wait_now <= 7:
         return "NORMAL", "#e8ff47"
     if wait_now <= 12:
